@@ -123,3 +123,4 @@ script.py
 .Trashes
 ehthumbs.db
 Thumbs.db
+*.code-workspace
