@@ -116,3 +116,4 @@ dmypy.json
 
 data
 script.py
+.DS_Store
