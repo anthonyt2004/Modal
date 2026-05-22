@@ -10,3 +10,8 @@ setuptools==81.0.0
 torch==2.11.0
 tqdm==4.67.3
 transformers==5.6.2
+matplotlib
+seaborn
+ipysigma
+lrclibapi
+vibenet
