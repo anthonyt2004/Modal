@@ -5,7 +5,7 @@ Looks at Billboard hits through four lenses: official genres vs. userdefined tag
 ## Setup
 
 ```bash
-pip install r requirements.txt
+pip install -r requirements.txt
 ```
 
 API keys (set as constants at the top of the notebook):
